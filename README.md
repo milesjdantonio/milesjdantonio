@@ -21,7 +21,7 @@
 
 ---
 
-### Projects, with receipts
+### Projects
 
 <table>
 <tr>
