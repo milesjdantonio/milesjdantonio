@@ -54,6 +54,21 @@ Outline a lot on a 3D map and get an AI floor plan, a furnished 3D walkthrough, 
 
 <sub>Go · PostgreSQL/PostGIS · JavaScript · Three.js · MapLibre · Firebase Auth · Gemma</sub>
 
+<details>
+<summary>🔧 To do: turn on sign-in for the live demo</summary>
+<br>
+
+Sign-in works when you run the full version locally. The live demo only runs the website and the design service, so there's no login provider, account API, or database behind it yet.
+
+1. Create a Firebase project, turn on email and password sign-in, and add `terrasim.house` to its authorized domains.
+2. Create a hosted PostgreSQL database with PostGIS, and run the migrations from `storage-service` (`go run ./cmd/migrate`).
+3. Deploy `storage-service` as a second Render service. Set `APP_ENV=production`, `DATABASE_URL`, `FIREBASE_PROJECT_ID`, Google application default credentials, and `ALLOWED_ORIGINS=https://terrasim.house`. Leave `FIREBASE_AUTH_EMULATOR_HOST` unset.
+4. Set `GENERATION_URL` on the account API to the design service's address, and give both services the same `GENERATION_SERVICE_TOKEN` (at least 32 characters).
+5. In `website/js/config.js`, set the live values of `storageBaseUrl` (the account API's address) and `auth.apiKey` (Firebase's public web key). Keep every private key out of that file.
+6. Test it on the live site: sign up, save a building, reload, and sign in from another browser. Then remove the "Sign-in is not available" note from TerraSim's README, and this one.
+
+</details>
+
 ## More Projects
 
 ### [Rhythm Architect](https://rhythmarchitect.online)
