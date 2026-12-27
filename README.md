@@ -32,7 +32,9 @@
 
 <a href="https://schmollcrossword.com"><img src="assets/crossword.svg" width="100%" alt="ASCII animation: a five by five crossword solved one word at a time. Each finished word flies at a boss, and three bosses are knocked out."></a>
 
-A free crossword game, live at v0.9.1: five new puzzles a day, a puzzle builder, and a 15-world campaign where you race bosses to finish the grid. A solo project, from design to hosting, built with AI assistance.
+**Official release: January 5, 2027**, with v0.9.2. You can already play v0.9.1.
+
+A free crossword game: five new puzzles a day, a puzzle builder, and a 15-world campaign where you race bosses to finish the grid. A solo project, from design to hosting, built with AI assistance.
 
 **Hard part:** Generating fillable grids fast. A backtracking solver always fills the slot with the fewest candidate words next, and looks up patterns in a trie. Seeded generation means everyone gets the same daily.
 
