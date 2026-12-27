@@ -32,13 +32,13 @@
 
 <a href="https://schmollcrossword.com"><img src="assets/crossword.svg" width="100%" alt="ASCII animation: a five by five crossword solved one word at a time. Each finished word flies at a boss, and three bosses are knocked out."></a>
 
-**Official release: January 5, 2027.** You can already play v0.9.2.
+**Official release: January 5, 2027.** You can already play v0.9.5.
 
 A free crossword game: five new puzzles a day, a puzzle builder, and a 15-world campaign where you race bosses to finish the grid. A solo project, from design to hosting, built with AI assistance.
 
 **Hard part:** Generating fillable grids fast. A backtracking solver always fills the slot with the fewest candidate words next, and looks up patterns in a trie. Seeded generation means everyone gets the same daily.
 
-**Links:** [Play it](https://schmollcrossword.com) · [Code](https://github.com/milesjdantonio/SchmollCrossword) · [How the puzzles are made](https://github.com/milesjdantonio/SchmollCrossword#how-the-puzzles-are-made) · [220+ JUnit tests](https://github.com/milesjdantonio/SchmollCrossword/tree/main/src/test/java/com/crossword) and 550+ front-end tests, [run on every push](https://github.com/milesjdantonio/SchmollCrossword/blob/main/.github/workflows/test.yml)
+**Links:** [Play it](https://schmollcrossword.com) · [Code](https://github.com/milesjdantonio/SchmollCrossword) · [How the puzzles are made](https://github.com/milesjdantonio/SchmollCrossword#how-the-puzzles-are-made) · [220+ JUnit tests](https://github.com/milesjdantonio/SchmollCrossword/tree/main/src/test/java/com/crossword) and 600+ front-end tests, [run on every push](https://github.com/milesjdantonio/SchmollCrossword/blob/main/.github/workflows/test.yml)
 
 <sub>Java · Spring Boot · TypeScript · React · PixiJS · Claude API · Docker</sub>
 
@@ -75,7 +75,7 @@ Sign-in works when you run the full version locally. The live demo only runs the
 
 ### [Rhythm Architect](https://rhythmarchitect.online)
 
-<a href="https://rhythmarchitect.online"><img src="assets/rhythm-architect.jpg" width="480" alt="Rhythm Architect main menu"></a>
+<a href="https://rhythmarchitect.online"><img src="assets/rhythm-architect.jpg" width="480" alt="Rhythm Architect in the middle of a song: notes falling down four neon lanes, two hits landing, and a 100-note combo"></a>
 
 Turns a song from YouTube into a playable 4-lane rhythm game chart, with the analysis running in your browser. A team project; I wrote 131 of the 161 commits, across the frontend, backend, and mapping pipeline.
 
