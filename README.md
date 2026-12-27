@@ -62,7 +62,7 @@ Outline a lot on a 3D map and get an AI floor plan, a furnished 3D walkthrough, 
 
 Turns a song from YouTube into a playable 4-lane rhythm game chart, with the analysis running in your browser. A team project; I wrote 131 of the 161 commits, across the frontend, backend, and mapping pipeline.
 
-**Hard part:** We first planned to have an LLM write the note charts, but the charts weren't accurate enough to play. I switched to analyzing the recording itself: SuperFlux onset detection in a Web Worker, plus Ensomi R2, an open-source trained charting model. That meant measuring tab-audio capture delay and lining it up with the YouTube player's timeline.
+**Hard part:** We first planned to have Claude write the note charts, but that wasn't going to be accurate enough to play. Now the game listens to the recording itself: a Web Worker finds the beats and note attacks, and Ensomi R2, an open-source AI model that runs in the browser, writes the chart. That meant measuring tab-audio capture delay and lining it up with the YouTube player's timeline.
 
 **Links:** [Play it](https://rhythmarchitect.online) (desktop Chrome or Edge) · [Code](https://github.com/milesjdantonio/RhythmArchitect) · [How mapping works](https://github.com/milesjdantonio/RhythmArchitect#how-mapping-works) · [Tests](https://github.com/milesjdantonio/RhythmArchitect#tests)
 
