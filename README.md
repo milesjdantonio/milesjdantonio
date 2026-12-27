@@ -1,8 +1,12 @@
 <h1 align="center">Hi, I'm Miles 👋</h1>
 
 <p align="center">
-  <b>CS @ Virginia Tech '29 · I build and ship full-stack apps, games, and hardware, with tests and docs you can check.</b><br>
-  <sub>Open to <b>Summer 2027 internships</b></sub>
+  <b>Miles D'Antonio, CS @ Virginia Tech '29.</b> I build full-stack apps, games, and hardware in Java, TypeScript, Go, and C++.<br>
+  Looking for <b>Summer 2027 internships</b>.
+</p>
+
+<p align="center">
+  🏆 2nd Place and Best Use of Gemma at a Google Developer Group hackathon · 🎮 <a href="https://schmollcrossword.com">Schmoll Crossword</a> is live
 </p>
 
 <p align="center">
@@ -10,125 +14,90 @@
   <a href="mailto:milesjdantonio@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-### The short version
+## Best Projects
 
-| Claim | Proof |
-|---|---|
-| I ship things people use | 4 live apps below, plus a [public beta of Schmoll Crossword](https://schmollcrossword.com) with 10 testers |
-| I deliver on a deadline | **2nd Place + Best Use of Gemma** at a Google Developer Group hackathon as lead dev of [TerraSim](https://github.com/milesjdantonio/TerraSim) (69 of its 86 commits) |
-| I test my work | 117 JUnit + 240+ Vitest/Playwright tests in [Rhythm Architect](https://github.com/milesjdantonio/RhythmArchitect#tests), 118 JUnit tests in [Schmoll Crossword](https://github.com/milesjdantonio/SchmollCrossword/tree/main/src/test/java/com/crossword), [CI with a PostGIS test database](https://github.com/milesjdantonio/TerraSim/blob/main/.github/workflows/ci.yml) in TerraSim |
-| I explain my decisions | [Architecture](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/ARCHITECTURE.md), [security](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/SECURITY.md), and [hardware decision](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/HARDWARE_DECISIONS.md) docs, and a [written reflection](https://github.com/milesjdantonio/RhythmArchitect/blob/main/Deliverable5_IndividualWriteups/Miles_WriteUp.md) on what I'd design differently |
+### Projection.ai
 
----
+<img src="assets/in-progress.svg" alt="In progress. The repo goes public February 1, 2027." height="28">
 
-### Projects
+<img src="assets/projection-ai.svg" width="100%" alt="ASCII animation: a dark room, a prompt being typed, a projector lining its picture up with the wall, and a sunken pirate ship appearing. A lantern is thrown at the ship and its windows light up.">
 
-<table>
-<tr>
-<td width="38%" valign="top">
-<a href="https://rhythmarchitect-frontend.onrender.com"><img src="assets/rhythm-architect.jpg" alt="Rhythm Architect main menu"></a>
-</td>
-<td valign="top">
+**The idea:** describe a world in plain words, and a projector puts it on a real wall, where you can play with it using your hands, your body, and objects you throw.
 
-#### [Rhythm Architect](https://rhythmarchitect-frontend.onrender.com)
+**Where it is:** designed, not built yet. I start building this spring: a C++ app that runs the projector and a depth camera, Claude to turn the description into a scene, and an Arduino control box. The animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
 
-Turns any song into a playable 4-lane rhythm game chart, with the analysis running in your browser.
+<sub>Planned: C++ · Claude API · Projection mapping · Depth camera · Arduino</sub>
 
-**Hard part:** We first planned to have an LLM write the note charts, but they weren't accurate enough to play. I switched to signal processing: SuperFlux onset detection in a Web Worker, plus a trained charting model. That meant measuring tab-audio capture delay and lining it up with the YouTube player's timeline.
+### [Schmoll Crossword](https://schmollcrossword.com)
 
-**My role:** Team of 4. I wrote about 120 of the 147 commits across the frontend, backend, and mapping pipeline.
+<a href="https://schmollcrossword.com"><img src="assets/crossword.svg" width="100%" alt="ASCII animation: a five by five crossword solved one word at a time. Each finished word flies at a boss, and three bosses are knocked out."></a>
 
-**Proof:** [Live demo](https://rhythmarchitect-frontend.onrender.com) · [How mapping works](https://github.com/milesjdantonio/RhythmArchitect#how-mapping-works) · [Test suite (JUnit, Vitest, Playwright)](https://github.com/milesjdantonio/RhythmArchitect#tests) · [API docs](https://github.com/milesjdantonio/RhythmArchitect/blob/main/docs/api.md)
+A free crossword game, live at v0.9.1: five new puzzles a day, a puzzle builder, and a 15-world campaign where you race bosses to finish the grid. A solo project, from design to hosting, built with AI assistance.
 
-<sub>TypeScript · React · Three.js · Web Workers · Java · Spring Boot · Supabase</sub>
-</td>
-</tr>
+**Hard part:** Generating fillable grids fast. A backtracking solver always fills the slot with the fewest candidate words next, and looks up patterns in a trie. Seeded generation means everyone gets the same daily.
 
-<tr>
-<td width="38%" valign="top">
-<a href="https://terrasim.house"><img src="assets/terrasim.jpg" alt="TerraSim showing an AI-designed house on a lot in Blacksburg, Virginia"></a>
-</td>
-<td valign="top">
+**Links:** [Play it](https://schmollcrossword.com) · [Code](https://github.com/milesjdantonio/SchmollCrossword) · [How the puzzles are made](https://github.com/milesjdantonio/SchmollCrossword#how-the-puzzles-are-made) · [220+ JUnit tests](https://github.com/milesjdantonio/SchmollCrossword/tree/main/src/test/java/com/crossword) and 550+ front-end tests, [run on every push](https://github.com/milesjdantonio/SchmollCrossword/blob/main/.github/workflows/test.yml)
 
-#### [TerraSim](https://terrasim.house) 🏆
+<sub>Java · Spring Boot · TypeScript · React · PixiJS · Claude API · Docker</sub>
 
-Outline a lot on a 3D map and get an AI floor plan, a furnished 3D walkthrough, and cost estimates. **2nd Place + Best Use of Gemma.**
+### [TerraSim](https://terrasim.house)
 
-**Hard part:** AI generation is slow and can fail partway through. The Go account API records each job in Postgres and claims it with a renewable lease. Jobs keep running if you close the tab, interrupted jobs can be picked up again, and the database stops a job from being completed twice.
+<img src="assets/award-second.svg" alt="2nd Place, Google Developer Group hackathon" height="28"> <img src="assets/award-gemma.svg" alt="Best Use of Gemma, Google Developer Group hackathon" height="28">
 
-**My role:** Lead developer on the team (69 of 86 commits, built in one hackathon weekend).
+<a href="https://terrasim.house"><img src="assets/terrasim.svg" width="100%" alt="ASCII animation: green hills, a lot outlined in gold, a floor plan, and a house that rises from it and turns in 3D."></a>
 
-**Proof:** [Live demo](https://terrasim.house) · [Architecture](https://github.com/milesjdantonio/TerraSim#architecture) · [CI: go vet, race-detector tests, PostGIS integration](https://github.com/milesjdantonio/TerraSim/blob/main/.github/workflows/ci.yml) · [Responsible AI notes](https://github.com/milesjdantonio/TerraSim#responsible-ai-and-development)
+Outline a lot on a 3D map and get an AI floor plan, a furnished 3D walkthrough, and cost estimates. I was the lead developer: 69 of 86 commits, in one hackathon weekend.
+
+**Hard part:** AI generation is slow and can fail partway through. The Go API records each job in Postgres and claims it with a renewable lease, so in the full-stack version a job keeps running if you close the tab, and the database stops it from being completed twice. The live demo is the simpler version, without accounts.
+
+**Links:** [Live demo](https://terrasim.house) · [Code](https://github.com/milesjdantonio/TerraSim) · [Architecture](https://github.com/milesjdantonio/TerraSim#architecture)
 
 <sub>Go · PostgreSQL/PostGIS · JavaScript · Three.js · MapLibre · Firebase Auth · Gemma</sub>
-</td>
-</tr>
 
-<tr>
-<td width="38%" valign="top">
-<a href="https://schmollcrossword.com"><img src="assets/schmoll-crossword.jpg" alt="Schmoll Crossword home screen"></a>
-</td>
-<td valign="top">
+## More Projects
 
-#### [Schmoll Crossword](https://schmollcrossword.com)
+### [Rhythm Architect](https://rhythmarchitect.online)
 
-A free crossword game with daily puzzles, unlimited puzzles, and a 15-world campaign. Solo project, live on its own domain.
+<a href="https://rhythmarchitect.online"><img src="assets/rhythm-architect.jpg" width="480" alt="Rhythm Architect main menu"></a>
 
-**Hard part:** Generating fillable grids fast. A backtracking solver always fills the slot with the fewest candidate words next, and looks up patterns in a letter tree. Seeded generation means everyone gets the same daily. Claude writes the clues and a second pass reviews them. Each daily is generated once and cached, so most of the game makes no API calls.
+Turns a song from YouTube into a playable 4-lane rhythm game chart, with the analysis running in your browser. A team project; I wrote 131 of the 161 commits, across the frontend, backend, and mapping pipeline.
 
-**My role:** Everything: design, backend, frontend, hosting, and a 10-person public beta.
+**Hard part:** We first planned to have an LLM write the note charts, but the charts weren't accurate enough to play. I switched to analyzing the recording itself: SuperFlux onset detection in a Web Worker, plus Ensomi R2, an open-source trained charting model. That meant measuring tab-audio capture delay and lining it up with the YouTube player's timeline.
 
-**Proof:** [Play it](https://schmollcrossword.com) · [How the puzzles are made](https://github.com/milesjdantonio/SchmollCrossword#how-the-puzzles-are-made) · [118 JUnit tests, including a solver speed test](https://github.com/milesjdantonio/SchmollCrossword/tree/main/src/test/java/com/crossword)
+**Links:** [Play it](https://rhythmarchitect.online) (desktop Chrome or Edge) · [Code](https://github.com/milesjdantonio/RhythmArchitect) · [How mapping works](https://github.com/milesjdantonio/RhythmArchitect#how-mapping-works) · [Tests](https://github.com/milesjdantonio/RhythmArchitect#tests)
 
-<sub>Java · Spring Boot · JavaScript · Claude API · Docker</sub>
-</td>
-</tr>
+<sub>TypeScript · React · Three.js · Web Workers · Java · Spring Boot · Supabase</sub>
 
-<tr>
-<td width="38%" valign="top">
-<a href="https://hokiebikerack.onrender.com"><img src="assets/hokiebikerack.jpg" alt="HokieBikeRack home screen"></a>
-</td>
-<td valign="top">
+### [HokieBikeRack](https://hokiebikerack.onrender.com)
 
-#### [HokieBikeRack](https://hokiebikerack.onrender.com)
+<a href="https://hokiebikerack.onrender.com"><img src="assets/hokiebikerack.jpg" width="480" alt="HokieBikeRack home screen"></a>
 
-A smart bike rack prototype. NFC cards unlock a servo latch, shaking the rack sets off an alarm, and staff, police, and admins each get a live dashboard.
+A smart bike rack prototype. NFC cards unlock a servo latch, shaking the rack sets off an alarm, and staff, police, and admins each get a live dashboard. A team project; I wrote the firmware, backend, and website.
 
-**Hard part:** Making a lock that fails safe. The rack decides locally and denies everyone when it has no key or enrolled cards. Raw card IDs are never stored, only an HMAC reference, and tamper events never move the lock. Midway through, we moved from an ESP32 to an Arduino Uno. The website's Rack Model page runs the real firmware on an emulated Uno, so you can try it without the hardware.
+**Hard part:** Making a lock that fails secure. The rack decides locally and denies everyone when it has no key or enrolled cards. Raw card IDs are never stored, only an HMAC reference, and tamper events never move the lock. The website's Rack Model page runs the real firmware on an emulated Uno, so you can try it without the hardware.
 
-**My role:** Team build. All 117 commits (firmware, backend, website) are mine.
-
-**Proof:** [Live dashboard](https://hokiebikerack.onrender.com) · [Architecture](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/ARCHITECTURE.md) · [Security model](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/SECURITY.md) · [Status and test results](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/PROJECT_STATUS.md) (45 firmware, 53 model, 23 backend integration tests)
+**Links:** [Live dashboard](https://hokiebikerack.onrender.com) · [Code](https://github.com/milesjdantonio/HokieBikeRack) · [Architecture](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/ARCHITECTURE.md) · [Security model](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/SECURITY.md) · [Test results](https://github.com/milesjdantonio/HokieBikeRack/blob/main/docs/PROJECT_STATUS.md)
 
 <sub>C++ (Arduino) · Java · Spring Boot · PostgreSQL · Flyway</sub>
 
-<sub>Known limits: not a certified lock; cloned UID cards aren't blocked. Clone-resistant cards are on the roadmap.</sub>
-</td>
-</tr>
-</table>
+<sub>Known limits: it isn't a certified lock, cloned UID cards aren't blocked, and the public demo has no login. Some demos sleep when idle, so the first load can take up to a minute.</sub>
 
-<sub>The Render-hosted demos sleep when idle, so the first load can take up to a minute.</sub>
-
----
-
-### Skills, and where to see them
+## Skills, and Where to See Them
 
 | Skill | Where it's shown |
 |---|---|
-| **Java / Spring Boot** | REST backends in [Rhythm Architect](https://github.com/milesjdantonio/RhythmArchitect), [Schmoll Crossword](https://github.com/milesjdantonio/SchmollCrossword), and [HokieBikeRack](https://github.com/milesjdantonio/HokieBikeRack) |
-| **TypeScript / React** | [Rhythm Architect](https://github.com/milesjdantonio/RhythmArchitect) frontend, Web Worker audio pipeline, Three.js visuals |
-| **Go + PostgreSQL** | [TerraSim](https://github.com/milesjdantonio/TerraSim) account API and design service, durable job leases, PostGIS |
-| **Algorithms** | [Crossword grid solver](https://github.com/milesjdantonio/SchmollCrossword#how-the-puzzles-are-made) (backtracking, fewest-candidates heuristic, trie) |
-| **Embedded (C++)** | [HokieBikeRack firmware](https://github.com/milesjdantonio/HokieBikeRack): NFC, servo, accelerometer, EEPROM, watchdog |
-| **AI integration** | Gemma in [TerraSim](https://github.com/milesjdantonio/TerraSim), Claude in [Schmoll Crossword](https://github.com/milesjdantonio/SchmollCrossword), and choosing not to use an LLM in [Rhythm Architect](https://github.com/milesjdantonio/RhythmArchitect#how-mapping-works) |
-| **Testing & CI** | JUnit, Vitest, Playwright, Go race-detector tests, [GitHub Actions](https://github.com/milesjdantonio/TerraSim/blob/main/.github/workflows/ci.yml) |
+| **Java / Spring Boot** | Backends for Schmoll Crossword, Rhythm Architect, and HokieBikeRack |
+| **TypeScript / React** | Schmoll Crossword and Rhythm Architect frontends |
+| **Go + PostgreSQL** | TerraSim's account API: durable job leases, PostGIS |
+| **Embedded C++** | HokieBikeRack firmware: NFC, servo, accelerometer, EEPROM, watchdog |
+| **Testing** | JUnit, Vitest, Playwright, and Go race-detector tests |
 
----
+I build with AI coding tools.
 
-### Now
+## Now
 
-- 🔭 Building a big update to **Schmoll Crossword** and polishing **Rhythm Architect**
-- 🎢 Before CS, I ran rides at Kings Dominion, including dispatching 32-rider trains on the Dominator coaster.
+- 🔭 Getting ready to build **Projection.ai**, and getting **Schmoll Crossword** ready for more players
+- 🎢 Before CS, I ran rides at Kings Dominion, including dispatching 32-rider trains on the Dominator coaster
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miles-dantonio">LinkedIn</a> · <a href="mailto:milesjdantonio@gmail.com">milesjdantonio@gmail.com</a>
