@@ -24,9 +24,9 @@
 
 **The idea:** tell light how to behave. Point a projector and a depth camera at something real, then say what you want to see and how it should react to you: "Hey Vega, make a rainbow spiral around that tree. When I close my fist, bring it to my hand."
 
-**Where it is:** the first demo works. In Castle Battle, a Kinect follows two people, and two armored warriors on the wall copy their moves and fight, ice against fire. That scene was built ahead of time. Voice and AI come next, this spring, and the animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
+**Where it is:** I'm starting the real build from scratch this spring, with my own design. A proof of concept, Castle Battle, came first: a Kinect follows two people, and two armored warriors on the wall copy their moves and fight, ice against fire. The animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
 
-<sub>So far: C++ · WebGL · Kinect v2 · Projection mapping<br>Planned: Claude API · Voice control · Arduino</sub>
+<sub>Proof of concept: C++ · WebGL · Kinect v2 · Projection mapping<br>Planned: Claude API · Voice control · Arduino</sub>
 
 ### [Schmoll Crossword](https://schmollcrossword.com)
 
