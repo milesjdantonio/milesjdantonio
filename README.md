@@ -16,17 +16,17 @@
 
 ## Best Projects
 
-### Projection.ai
+### HeyVega
 
 <img src="assets/in-progress.svg" alt="In progress. The repo goes public February 1, 2027." height="28">
 
-<img src="assets/projection-ai.svg" width="100%" alt="ASCII animation: a dark room, a prompt being typed, a projector lining its picture up with the wall, and a sunken pirate ship appearing. A lantern is thrown at the ship and its windows light up.">
+<img src="assets/heyvega.svg" width="100%" alt="ASCII animation: a projector beside a tree at night. Someone asks Vega for a rainbow spiral around the tree, and it appears and spins. A hand closes into a fist and the spiral becomes a circle that flies to it. The hand opens and the spiral goes back to the tree.">
 
-**The idea:** describe a world in plain words, and a projector puts it on a real wall, where you can play with it using your hands, your body, and objects you throw.
+**The idea:** tell light how to behave. Point a projector and a depth camera at something real, then say what you want to see and how it should react to you: "Hey Vega, make a rainbow spiral around that tree. When I close my fist, bring it to my hand."
 
-**Where it is:** designed, not built yet. I start building this spring: a C++ app that runs the projector and a depth camera, Claude to turn the description into a scene, and an Arduino control box. The animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
+**Where it is:** the first demo works. In Castle Battle, a Kinect follows two people, and two armored warriors on the wall copy their moves and fight, ice against fire. That scene was built ahead of time. Voice and AI come next, this spring, and the animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
 
-<sub>Planned: C++ · Claude API · Projection mapping · Depth camera · Arduino</sub>
+<sub>So far: C++ · WebGL · Kinect v2 · Projection mapping<br>Planned: Claude API · Voice control · Arduino</sub>
 
 ### [Schmoll Crossword](https://schmollcrossword.com)
 
@@ -113,7 +113,7 @@ I build with AI coding tools.
 
 ## Now
 
-- 🔭 Getting ready to build **Projection.ai**, and getting **Schmoll Crossword** ready for more players
+- 🔭 Building **HeyVega**, and getting **Schmoll Crossword** ready for more players
 - 🎢 Before CS, I ran rides at Kings Dominion, including dispatching 32-rider trains on the Dominator coaster
 
 <p align="center">
