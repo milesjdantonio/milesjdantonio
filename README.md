@@ -20,7 +20,34 @@
 
 <img src="assets/in-progress.svg" alt="In progress. The repo goes public February 1, 2027." height="28">
 
-<img src="assets/heyvega.svg" width="100%" alt="ASCII animation of six things to ask Vega for. Each time, a ball of teal light opens, swirls and outlines something real, and the scene grows out of it: a rainbow spiral on a tree that flies to a closed fist, a castle where two players fight as ice and fire, Battleship on a pool table, Connect 4 on a garage door, a cardboard box that becomes a treasure chest, and lines that show where a pool shot will go.">
+<img src="assets/heyvega.svg" width="100%" alt="ASCII animation of six things to ask Vega for. Each time, a ball of teal light opens, swirls and outlines something real, and the scene grows out of it: a rainbow spiral on a tree that flies to a closed fist, a castle where two players fight as ice and fire, two-player Battleship on a pool table, Connect 4 on a garage door with buttons to press, a cardboard box that becomes a treasure chest, and lines that show where a pool shot will go.">
+
+**Pick one to watch:**
+
+<details name="vega">
+<summary>🌈 Light spiral</summary>
+<img src="assets/vega/tree.svg" width="100%" alt="ASCII animation: a rainbow spiral winds around a tree, then flies to a closed fist.">
+</details>
+<details name="vega">
+<summary>🏰 Castle battle</summary>
+<img src="assets/vega/castle.svg" width="100%" alt="ASCII animation: two players fight on a castle wall as ice and fire warriors that copy their moves.">
+</details>
+<details name="vega">
+<summary>🚢 Battleship</summary>
+<img src="assets/vega/battleship.svg" width="100%" alt="ASCII animation: a pool table becomes two boards with a divider, and players call out squares until a battleship sinks.">
+</details>
+<details name="vega">
+<summary>🔴 Connect 4</summary>
+<img src="assets/vega/connect4.svg" width="100%" alt="ASCII animation: a garage door becomes the board, with a button to press under each column.">
+</details>
+<details name="vega">
+<summary>💰 Treasure chest</summary>
+<img src="assets/vega/chest.svg" width="100%" alt="ASCII animation: a cardboard box becomes a treasure chest that opens when someone knocks.">
+</details>
+<details name="vega">
+<summary>🎱 Pool shot</summary>
+<img src="assets/vega/pool.svg" width="100%" alt="ASCII animation: lines show where a pool shot will go, Vega marks where to hit, and the ball drops.">
+</details>
 
 **The idea:** tell light how to behave. Point a projector and a depth camera at something real, then say what you want to see and how it should react to you: "Hey Vega, make a rainbow spiral around that tree. When I close my fist, bring it to my hand."
 
