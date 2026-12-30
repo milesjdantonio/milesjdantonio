@@ -20,11 +20,11 @@
 
 <img src="assets/in-progress.svg" alt="In progress. The repo goes public February 1, 2027." height="28">
 
-<img src="assets/heyvega.svg" width="100%" alt="ASCII animation: a projector beside a tree at night. Someone asks Vega for a rainbow spiral around the tree, and it appears and spins. A hand closes into a fist and the spiral becomes a circle that flies to it. The hand opens and the spiral goes back to the tree.">
+<img src="assets/heyvega.svg" width="100%" alt="ASCII animation of six things to ask Vega for. Each time, a ball of teal light opens, swirls and outlines something real, and the scene grows out of it: a rainbow spiral on a tree that flies to a closed fist, a castle where two players fight as ice and fire, Battleship on a pool table, Connect 4 on a garage door, a cardboard box that becomes a treasure chest, and lines that show where a pool shot will go.">
 
 **The idea:** tell light how to behave. Point a projector and a depth camera at something real, then say what you want to see and how it should react to you: "Hey Vega, make a rainbow spiral around that tree. When I close my fist, bring it to my hand."
 
-**Where it is:** I'm starting the real build from scratch this spring, with my own design. A proof of concept, Castle Battle, came first: a Kinect follows two people, and two armored warriors on the wall copy their moves and fight, ice against fire. The animation shows what I'm aiming for. The repo is private for now and goes public on February 1, 2027.
+**Where it is:** I'm starting the real build from scratch this spring, with my own design. A proof of concept, Castle Battle, came first: a Kinect follows two people, and two armored warriors on the wall copy their moves and fight, ice against fire. The animation shows what I'm aiming for: six things to ask Vega for, one after another. The repo is private for now and goes public on February 1, 2027.
 
 <sub>Proof of concept: C++ · WebGL · Kinect v2 · Projection mapping<br>Planned: Claude API · Voice control · Arduino</sub>
 

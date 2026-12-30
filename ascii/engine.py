@@ -62,24 +62,26 @@ class Frame:
             self.co[r, c] = (color[i] * 255).astype(int)
 
 
-def write(path, frames, fps, title, desc, still, colors=40):
+def write(path, frames, fps, title, desc, still, colors=40, pin=()):
+    """still is the frame shown when motion is turned off. Colours in pin are kept exactly as they are."""
     n = len(frames)
     # one palette for the whole animation
     used = np.concatenate([f.co[f.ch != " "] for f in frames])
-    pal = Image.fromarray(used.reshape(1, -1, 3).astype("uint8")).quantize(colors, method=Image.Quantize.MEDIANCUT)
-    table = np.array(pal.getpalette()[:colors * 3]).reshape(-1, 3)
+    pal = Image.fromarray(used.reshape(1, -1, 3).astype("uint8")).quantize(colors - len(pin), method=Image.Quantize.MEDIANCUT)
+    table = np.array(list(np.ravel(pin).astype(int)) + pal.getpalette()[:(colors - len(pin)) * 3]).reshape(-1, 3)
     keys = []
     for f in frames:
         idx = ((f.co[:, :, None, :] - table[None, None]) ** 2).sum(-1).argmin(-1)
         keys.append(np.where(f.ch == " ", -1, idx))
+    chars, keys = np.array([f.ch for f in frames]).transpose(1, 2, 0).tolist(), np.array(keys).transpose(1, 2, 0).tolist()
     groups = {}
     for r in range(ROWS):
         for c in range(COLS):
-            t = 0
+            t, cell, key = 0, chars[r][c], keys[r][c]
             while t < n:
-                ch, k = frames[t].ch[r, c], keys[t][r, c]
+                ch, k = cell[t], key[t]
                 e = t + 1
-                while e < n and frames[e].ch[r, c] == ch and keys[e][r, c] == k:
+                while e < n and cell[e] == ch and key[e] == k:
                     e += 1
                 if k >= 0:
                     groups.setdefault((t, e), {}).setdefault(r, []).append((c, k, ch))
@@ -101,7 +103,7 @@ def write(path, frames, fps, title, desc, still, colors=40):
                 j = i + 1
                 while j < len(cells) and cells[j][0] == cells[j - 1][0] + 1 and cells[j][1] == cells[i][1]:
                     j += 1
-                s = "".join(x[2] for x in cells[i:j])
+                s = "".join(x[2] for x in cells[i:j]).replace("&", "&amp;").replace("<", "&lt;")
                 n_ = j - i
                 length = f' textLength="{n_ * CW:.4g}"' if n_ > 2 else ""
                 out.append(f'<text x="{PAD + cells[i][0] * CW:.5g}" y="{PAD + r * CH + 9.6:.5g}" class="c{cells[i][1]}"{length}>{s}</text>')
